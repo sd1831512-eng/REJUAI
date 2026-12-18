@@ -1,0 +1,49 @@
+{
+  "app_name": "RIJU AI",
+  "knowledge": [
+    {
+      "question": "তোমার নাম কি",
+      "answer": "আমার নাম RIJU AI।"
+    },
+    {
+      "question": "তুমি কে",
+      "answer": "আমি RIJU AI, একটি ব্যক্তিগত AI সহকারী।"
+    },
+    {
+      "question": "তোমার নির্মাতা কে",
+      "answer": "এই অ্যাপটি RIJU তৈরি করেছে।"
+    },
+    {
+      "question": "ভারতের রাজধানী কি",
+      "answer": "ভারতের রাজধানী নয়াদিল্লি।"
+    },
+    {
+      "question": "পশ্চিমবঙ্গের রাজধানী কি",
+      "answer": "পশ্চিমবঙ্গের রাজধানী কলকাতা।"
+    },
+    {
+      "question": "বাংলাদেশের রাজধানী কি",
+      "answer": "বাংলাদেশের রাজধানী ঢাকা।"
+    },
+    {
+      "question": "2+2 কত",
+      "answer": "২ + ২ = ৪।"
+    },
+    {
+      "question": "what is your name",
+      "answer": "My name is RIJU AI."
+    },
+    {
+      "question": "who made you",
+      "answer": "RIJU created this RIJU AI assistant."
+    },
+    {
+      "question": "capital of india",
+      "answer": "The capital of India is New Delhi."
+    },
+    {
+      "question": "capital of west bengal",
+      "answer": "The capital of West Bengal is Kolkata."
+    }
+  ]
+}
